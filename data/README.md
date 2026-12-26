@@ -1,1 +1,1 @@
-blah
+Download the MSigDB v2026.1 human C2 canonical pathway symbols GMT from https://www.gsea-msigdb.org/gsea/msigdb/ and place it at `data/c2.cp.v2026.1.Hs.symbols.gmt.txt`. TCGA data are retrieved by curatedTCGAData. g:Profiler and msigdbr require access to their resources; record the database versions used.
